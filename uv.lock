@@ -4,14 +4,15 @@ requires-python = ">=3.9"
 
 [[package]]
 name = "alint"
-version = "0.21.2"
+version = "0.24.0"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/58/e4/8454daef27099ad7a2c9027a7ac03c54569d6990b9687af4a3526e4a6219/alint-0.21.2-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:469a1cfb6b5d1f3bc592db017c9df82655efda177b908434b52e98bf696c387d", size = 8349231, upload-time = "2026-11-06T22:30:45.938Z" },
-    { url = "https://files.pythonhosted.org/packages/ac/16/61f94c6cb4c34b6b393b6c44b0cebcf14b03ed4d5ad1acb29f055327c0d5/alint-0.21.2-py3-none-macosx_11_0_arm64.whl", hash = "sha256:01d793b05f5145a92a6e34da4b080c226ac0ce8ab4f40b137b342a8473ab2f12", size = 7692064, upload-time = "2026-11-06T22:30:48.117Z" },
-    { url = "https://files.pythonhosted.org/packages/09/aa/71dbf57126011144540bf42c1190ba7401115c696fc0431aa4eae31b238b/alint-0.21.2-py3-none-manylinux_2_17_aarch64.musllinux_1_2_aarch64.whl", hash = "sha256:625268729895a8f9b770676e57be8e56464342e4f6056ffe84eee4f3d4775f47", size = 7829476, upload-time = "2026-11-06T22:30:49.934Z" },
-    { url = "https://files.pythonhosted.org/packages/1e/02/91ac15b4d1e30a54806d13c550a069b84c690d999c0444db7b18c2c34ad3/alint-0.21.2-py3-none-manylinux_2_17_x86_64.musllinux_1_2_x86_64.whl", hash = "sha256:bce579a3d31cb8aa530ae8bed1cf1df9ca040edb7e9c82e856a115654ee35794", size = 8714884, upload-time = "2026-11-06T22:30:51.893Z" },
-    { url = "https://files.pythonhosted.org/packages/99/9d/b0686ef1f36a6efdd73d3122b1365b0d56db524bc91157730cd10ee9e529/alint-0.21.2-py3-none-win_amd64.whl", hash = "sha256:5b90fd82adcaf3d085cb576452d62786c668680e11cc0bffdc770370697bd334", size = 8853109, upload-time = "2026-11-06T22:30:54.166Z" },
+    { url = "https://files.pythonhosted.org/packages/74/fc/34908bd5ed2137383e78760e91e065f654b0d8173921f280376882234a5e/alint-0.24.0-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:e65f166c0869a6f3fca363fa5658e8724a607aae97a6f7f08df6ac063a169318", size = 10010909, upload-time = "2026-12-02T02:44:14.331Z" },
+    { url = "https://files.pythonhosted.org/packages/5e/9b/b4780d5acfc91678de398a827f6bbd11206bbfb1de6a0eeee8eb5b23e632/alint-0.24.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:fce8c3b963d320fb801acdf8120e9b1f329a0b7d7023d2bdf87d07fb82149066", size = 9178859, upload-time = "2026-12-02T02:44:16.372Z" },
+    { url = "https://files.pythonhosted.org/packages/89/1e/e85cf4031218e901e4b613583c05c255eb38757d2ce4dc65487d0e9b9a24/alint-0.24.0-py3-none-manylinux_2_17_aarch64.musllinux_1_2_aarch64.whl", hash = "sha256:0f59f75c9d01b8046827faf91976a3c7a4fb8be0cb62c9be73ba5fbfa9b9325a", size = 9321765, upload-time = "2026-12-02T02:44:18.482Z" },
+    { url = "https://files.pythonhosted.org/packages/bc/d0/9a8873686e5e74da7865459569f112eee3367981e977d5e0f77b86d11110/alint-0.24.0-py3-none-manylinux_2_17_x86_64.musllinux_1_2_x86_64.whl", hash = "sha256:a5ae28dcb4cdef100a25cf21e69b29e1b2f90277f6326f85b42dcf29903c38f6", size = 10403157, upload-time = "2026-12-02T02:44:20.405Z" },
+    { url = "https://files.pythonhosted.org/packages/6f/57/74713214ee4f4f74baf4b00f3c0f42ce4f862bdaccb80e0c7965638f82a7/alint-0.24.0-py3-none-win_amd64.whl", hash = "sha256:0f8ab50aaf778e90c4ea3a21208a2e54157910cea74341cd93be2abb1d3067ef", size = 10584362, upload-time = "2026-12-02T02:44:22.203Z" },
+    { url = "https://files.pythonhosted.org/packages/1f/96/023d72d92a304827186a18aff2dea27faf81cb85ebcc82b2afe2fb3741a3/alint-0.24.0-py3-none-win_arm64.whl", hash = "sha256:a858274cdeb8bff7b898a9cabce40a5ca3665660d03b2b819584ffc7c1fb7be0", size = 9539663, upload-time = "2026-12-02T02:44:24.285Z" },
 ]
 
 [[package]]
@@ -27,4 +28,4 @@ dev = [
 [package.metadata]
 
 [package.metadata.requires-dev]
-dev = [{ name = "alint", specifier = "==0.21.2" }]
+dev = [{ name = "alint", specifier = "==0.24.0" }]
